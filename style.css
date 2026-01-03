@@ -1,0 +1,138 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  font-family: 'Georgia', serif;
+  overflow: hidden;
+}
+
+.contenedor {
+  padding: 10px;
+  max-width: 900px;
+  padding-left: 0px;
+  margin-top: 40px;
+}
+h1 {
+  position: fixed;
+  bottom: 450px;
+  right: 150px;
+  width: 50vw;
+  max-width: 840px;
+  font-family: 'Dancing Script', cursive;
+  font-size: 60px;
+  font-weight: 1000;
+  color: #111;
+  letter-spacing: 1px;
+  margin-top: 0px;     /* baja o sube */
+  text-align: center;
+}
+
+
+.poema {
+  font-family: 'Dancing Script', cursive;
+  font-size: 26px;
+  line-height: 1.8;
+  color: #222;
+  font-weight: 500;
+  margin-top: 20px;
+  margin-left: 50px;
+}
+
+/* VIDEO ABAJO DERECHA */
+.video-romantico {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+
+  width: 50vw;          /* grande y elegante */
+  max-width: 1040px;     /* límite en pantallas grandes */
+  min-width: 750px;     /* no se deforma en pantallas pequeñas */
+
+  aspect-ratio: 16 / 9; /* HORIZONTAL */
+  object-fit: cover;
+
+  border-radius: 28px;
+  background: rgb(255, 255, 255);
+
+  box-shadow: 
+    0 15px 35px rgba(0, 0, 0, 0.25);
+
+  z-index: 5;
+}
+
+#letra {
+  font-family: 'Dancing Script', cursive;
+  font-size: 28px;
+  color: #444;
+  font-style: italic;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+#playBtn {
+  margin-top: 35px;
+  padding: 12px 25px;
+  font-size: 18px;
+  background: #ff4d6d;
+  border: none;
+  border-radius: 50px;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 0 15px rgba(255, 77, 109, 0.6);
+  transition: transform 0.2s;
+  margin-top: 20px;
+  margin-left: 50px;
+}
+
+#playBtn:hover {
+  transform: scale(1.05);
+}
+@media (max-width: 768px) {
+  .video-wrapper {
+    width: 94vw;
+    right: 3vw;
+    bottom: 15px;
+    padding: 10px;
+    border-radius: 26px;
+  }
+
+  .video-romantico {
+    width: 100%;
+    border-radius: 0px;
+  }
+}
+.sticker {
+  position: fixed;
+  width: 200px;
+  pointer-events: none; /* no molesta al click */
+  opacity: 0.9;
+}
+
+/* POSICIONES */
+.s1 {
+  top: 50px;
+  left: 10px;
+}
+
+.s2 {
+  top: 80%;
+  left: 20%;
+}
+
+.s3 {
+  bottom: 25px;
+  right: 55%;
+}
+.s4 {
+  position: fixed;
+
+  width: 500px;        /* ⚠️ 400px es enorme */
+  
+  bottom: 0px;        /* más abajo */
+  left: 965px;        /* se aleja del borde del video */
+
+  z-index: 20;
+}
+
+
